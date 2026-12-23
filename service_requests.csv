@@ -1,0 +1,361 @@
+request_id,booking_id,request_date,service_type,priority,resolution_minutes,request_status
+1,268,2026/07/21,Maintenance,Medium,60,Completed
+2,272,2026/09/12,maintenance,Medium,110,Completed
+3,211,2025/09/02,Housekeeping,Low,150,Completed
+4,471,2025/06/05,laundry,Low,175,Completed
+5,383,2025/06/05,maintenance,Medium,90,Completed
+6,12,2026/05/12,LAUNDRY,Low,230,Completed
+7,38,2026/02/25,Room Service,Low,30,Completed
+8,191,2026/02/28,room service,High,185,Completed
+9,39,2025/09/17, room service,Low,190,Completed
+10,446,2026/01/04,ROOM SERVICE,High,55,Completed
+11,448,2026/05/22,Room Service,Low,15,Completed
+12,35,2025/08/07,Room Service,Medium,110,Completed
+13,325,2026/05/01,MAINTENANCE,Medium,65,Completed
+14,253,2026/04/20, HOUSEKEEPING,Medium,130,Completed
+15,46,2026/04/27,HOUSEKEEPING,Low,240,Completed
+16,323,2026/09/19,Airport Pickup,Low,115,Completed
+17,57,2025/08/10,airport pickup,High,170,Completed
+18,173,2025/09/04, Laundry,High,230,Completed
+19,142,2026/05/13,housekeeping,Medium,225,Completed
+20,195,2026/09/20,Housekeeping ,Medium,50,Completed
+21,64,2025/09/09, MAINTENANCE,Low,200,Completed
+22,78,2026/02/14,Airport Pickup,Low,150,Completed
+23,341,2026/10/09,Room Service,Low,135,Completed
+24,199,2026/05/08,Maintenance,Medium,65,Completed
+25,335,2026/08/19,room service,High,125,Completed
+26,150,2026/03/18,Laundry,Low,160,Completed
+27,372,2026/04/10,room service,Low,215,Completed
+28,260,2026/09/01,Room Service ,Low,130,Completed
+29,137,2026/03/20,Housekeeping,Low,210,Completed
+30,212,2026/08/19,room service,High,185,Completed
+31,267,2025/07/23, Room Service,Low,180,Completed
+32,252,2026/05/17,  room service  ,Low,240,Completed
+33,122,2026/02/27,housekeeping,Low,135,Completed
+34,27,2026/04/28, ROOM SERVICE,Medium,205,Completed
+35,24,2025/05/10,Laundry,Low,55,Completed
+36,436,2025/05/19,Room Service,Low,55,Completed
+37,105,2026/01/20,Room Service,Medium,195,Completed
+38,114,2026/07/26,Housekeeping,Low,130,Completed
+39,87,2025/11/14,Housekeeping ,Low,135,Completed
+40,232,2026/07/26, AIRPORT PICKUP,Medium,175,Completed
+41,251,2026/06/26,Airport Pickup,Medium,170,Completed
+42,303,2026/05/20,Room Service,Low,185,Completed
+43,124,2026/02/17,Housekeeping,Low,140,Completed
+44,232,2026/07/25, MAINTENANCE,Low,45,Completed
+45,125,2025/05/12,room service,Low,15,Completed
+46,265,2025/07/17,HOUSEKEEPING,Medium,230,Completed
+47,445,2026/03/19,Laundry,Low,140,Completed
+48,211,2025/09/05,housekeeping,Low,40,Completed
+49,200,2026/08/24,Room Service,High,145,Completed
+50,427,2026/01/04,Airport Pickup,Medium,35,Completed
+51,290,2026/08/25,ROOM SERVICE,Medium,10,Completed
+52,132,2026/07/26,room service,Low,15,Completed
+53,122,2026/02/28,ROOM SERVICE,Medium,150,Completed
+54,84,2026/09/11,housekeeping,Low,95,Completed
+55,279,2026/08/04,Laundry ,High,200,Completed
+56,14,2025/08/17,housekeeping,Low,65,Completed
+57,179,2025/10/20,housekeeping ,Low,45,Completed
+58,326,2026/10/08,Housekeeping ,Low,15,Completed
+59,344,2026/10/12,Laundry,Low,60,Completed
+60,387,2026/09/22,LAUNDRY,Low,105,Completed
+61,184,2026/01/18,ROOM SERVICE,Low,200,Completed
+62,223,2026/07/27,Laundry,Low,30,Completed
+63,428,2026/06/30,ROOM SERVICE ,Low,20,Completed
+64,194,2026/08/05,room service,High,75,Completed
+65,22,2026/06/01,housekeeping,Low,95,Completed
+66,336,2025/06/14,housekeeping,Medium,15,Completed
+67,124,2026/02/17,  Room Service  ,Medium,160,Completed
+68,480,2025/09/20,Laundry,Low,60,Completed
+69,99,2025/05/05,room service,Medium,195,Completed
+70,279,2026/08/02,Room Service ,Low,35,Completed
+71,83,2026/01/20, room service,Low,125,Completed
+72,49,2025/08/29, Room Service,Medium,160,Completed
+73,255,2026/08/18,Housekeeping,Low,120,Completed
+74,59,2026/05/02,Laundry,High,70,Completed
+75,321,2026/02/25,ROOM SERVICE,High,125,Completed
+76,65,2025/05/29,Room Service,Medium,15,Completed
+77,65,2025/05/28,Room Service ,Low,105,Completed
+78,421,2025/06/09, Housekeeping,Low,75,Completed
+79,394,2025/06/11,Laundry,Low,135,Completed
+80,168,2026/09/23,ROOM SERVICE,Low,10,Completed
+81,451,2025/10/19,maintenance,Medium,25,Completed
+82,291,2026/05/31,room service ,Medium,85,Completed
+83,413,2025/06/16, ROOM SERVICE,Low,35,Completed
+84,444,2025/09/30,ROOM SERVICE,Medium,15,Completed
+85,289,2026/07/02,HOUSEKEEPING,Low,215,Completed
+86,152,2026/03/29,Room Service,Low,175,Completed
+87,288,2026/03/08,Housekeeping,Low,60,Completed
+88,326,2026/10/07,room service,Low,70,Completed
+89,50,2025/10/21,Housekeeping ,Medium,30,Completed
+90,143,2025/10/05,Room Service,Medium,40,Completed
+91,349,2025/08/10,Housekeeping,Medium,160,Completed
+92,197,2026/02/23,airport pickup,Low,180,Completed
+93,286,2026/09/09,Laundry,Low,30,Completed
+94,200,2026/08/24,HOUSEKEEPING,Medium,120,Completed
+95,290,2026/08/26,maintenance,High,105,Completed
+96,428,2026/07/02,Room Service ,High,40,Completed
+97,250,2025/11/13, Room Service,Low,220,Completed
+98,60,2026/05/22,Laundry,Low,50,Completed
+99,60,2026/05/22,Room Service,Low,10,Completed
+100,9,2025/07/05,laundry,High,125,Completed
+101,280,2025/10/14,MAINTENANCE ,Low,10,Completed
+102,154,2025/10/28,room service,Low,135,Completed
+103,284,2025/07/08,Room Service,Low,230,Completed
+104,90,2026/03/25,housekeeping,Low,215,Completed
+105,59,2026/05/01,Laundry,Low,145,Completed
+106,345,2026/04/07,Airport Pickup,Low,120,Completed
+107,271,2025/07/09,Housekeeping,Medium,195,Completed
+108,90,2026/03/25,Room Service ,Low,80,Completed
+109,85,2026/03/23,room service,Medium,40,Completed
+110,168,2026/09/23,AIRPORT PICKUP,Low,105,Completed
+111,59,2026/05/03,Housekeeping,Medium,30,Completed
+112,70,2025/06/07,  Housekeeping  ,Low,95,Completed
+113,175,2026/02/22, Laundry,Medium,160,Completed
+114,415,2026/10/03, ROOM SERVICE,Low,135,Completed
+115,41,2026/03/11,Housekeeping,Low,15,Completed
+116,373,2025/06/01,Maintenance,High,85,Completed
+117,316,2026/07/23,airport pickup ,Low,205,Completed
+118,447,2026/03/01,Room Service,Medium,100,Completed
+119,191,2026/03/02,Room Service,Medium,140,Completed
+120,179,2025/10/21,Maintenance,Medium,25,Completed
+121,81,2026/06/17,Laundry,Low,100,Completed
+122,66,2026/01/22,Room Service,Low,55,Completed
+123,380,2025/10/19,Maintenance,Low,60,Completed
+124,404,2025/09/24,HOUSEKEEPING,Medium,240,Completed
+125,126,2025/09/14,housekeeping,High,25,Completed
+126,292,2025/08/10,Room Service,Medium,180,Completed
+127,300,2026/05/15,Housekeeping,Low,220,Completed
+128,338,2026/06/09,Laundry,Medium,115,Completed
+129,456,2025/07/24,Airport Pickup,Medium,180,Completed
+130,96,2026/08/06,Housekeeping,High,60,Completed
+131,444,2025/09/29,Housekeeping,Medium,110,Completed
+132,182,2025/05/04,Housekeeping,Low,20,Completed
+133,160,2026/05/05,Maintenance,Medium,105,Completed
+134,93,2026/01/05,maintenance,Medium,80,Completed
+135,398,2026/08/19,AIRPORT PICKUP,Medium,60,Completed
+136,239,2025/07/31,laundry,Low,150,Completed
+137,227,2026/01/13,room service ,Low,135,Completed
+138,468,2026/03/15,MAINTENANCE,Low,90,Completed
+139,291,2026/06/01,HOUSEKEEPING,Medium,10,Completed
+140,369,2025/10/16,HOUSEKEEPING,Medium,75,Completed
+141,142,2026/05/13,Airport Pickup,High,230,Completed
+142,141,2026/09/13,housekeeping,Low,200,Completed
+143,277,2026/10/09,housekeeping,Low,155,Completed
+144,23,2025/08/25,airport pickup,Low,15,Completed
+145,91,2025/05/23,ROOM SERVICE ,Low,160,Completed
+146,274,2025/11/06,Airport Pickup,High,25,Completed
+147,238,2026/05/14,Room Service,Low,120,Completed
+148,204,2026/09/17,Housekeeping,Medium,135,Completed
+149,104,2026/03/08, room service,Medium,130,Completed
+150,127,2025/08/29,Laundry,Medium,125,Completed
+151,138,2025/08/15,housekeeping,Medium,230,Completed
+152,134,2026/05/30,Housekeeping,High,225,Completed
+153,206,2025/10/15,Airport Pickup,Low,95,Completed
+154,436,2025/05/19,MAINTENANCE,Low,225,Completed
+155,59,2026/05/03,Housekeeping,Medium,170,Completed
+156,196,2025/06/17, airport pickup,Medium,105,Completed
+157,80,2026/09/26,Room Service,Medium,175,Completed
+158,165,2025/07/02,Housekeeping,Medium,55,Completed
+159,267,2025/07/22,ROOM SERVICE,High,200,Completed
+160,96,2026/08/05,Laundry,Medium,130,Completed
+161,382,2026/08/20,housekeeping ,Medium,50,Completed
+162,280,2025/10/15,Room Service,Low,85,Completed
+163,129,2026/06/12,HOUSEKEEPING,Low,85,Completed
+164,478,2026/01/26,Laundry,Medium,85,Completed
+165,363,2026/07/16,Housekeeping,Low,50,Completed
+166,40,2026/08/29,room service ,Medium,90,Completed
+167,111,2026/04/15,HOUSEKEEPING,Medium,185,Completed
+168,94,2026/04/21, housekeeping,Medium,210,Completed
+169,231,2025/09/26,  ROOM SERVICE  ,Low,135,Completed
+170,99,2025/05/03,HOUSEKEEPING,Low,240,Completed
+171,257,2026/04/01,Laundry,High,185,Completed
+172,418,2025/11/02,LAUNDRY,Low,210,Completed
+173,186,2026/08/17,Laundry,Low,195,Completed
+174,330,2026/06/11,Laundry,Medium,125,Completed
+175,253,2026/04/18,Maintenance,Low,65,Completed
+176,162,2026/04/23,HOUSEKEEPING,Low,185,Completed
+177,77,2026/08/05,LAUNDRY ,High,240,Completed
+178,436,2025/05/16, Laundry,Low,70,Completed
+179,251,2026/06/25,room service,High,35,Completed
+180,317,2025/11/06,ROOM SERVICE,Low,180,Completed
+181,7,2026/06/11,room service,Medium,200,Completed
+182,253,2026/04/19,Room Service,Low,115,Completed
+183,394,2025/06/11,MAINTENANCE ,Medium,240,Completed
+184,474,2026/01/18,laundry,High,155,Completed
+185,341,2026/10/11,MAINTENANCE ,Medium,30,Completed
+186,26,2025/08/09,Maintenance,Low,210,Completed
+187,36,2026/09/06,Airport Pickup,Low,210,Completed
+188,217,2025/08/01, Laundry,Low,45,Completed
+189,134,2026/05/29,ROOM SERVICE,Low,75,Completed
+190,54,2026/04/29,ROOM SERVICE ,Low,45,Completed
+191,410,2026/02/02, Maintenance,Medium,75,Completed
+192,136,2025/06/02,Room Service,Low,100,Completed
+193,270,2025/08/23,laundry,High,230,Completed
+194,474,2026/01/18,  housekeeping  ,Low,45,Completed
+195,320,2025/08/07,AIRPORT PICKUP,Low,105,Completed
+196,452,2025/11/10,Housekeeping,Low,215,Completed
+197,460,2026/08/05,HOUSEKEEPING,Low,10,Completed
+198,84,2026/09/10,HOUSEKEEPING ,Low,115,Completed
+199,461,2025/11/27,Laundry,Medium,125,Completed
+200,387,2026/09/22,Housekeeping,Low,200,Completed
+201,293,2026/09/22,ROOM SERVICE,Low,180,Completed
+202,94,2026/04/22,Housekeeping,Low,185,Completed
+203,305,2025/10/16,Housekeeping,Low,40,Completed
+204,223,2026/07/25,Laundry,Low,135,Completed
+205,212,2026/08/19,HOUSEKEEPING,Low,120,Completed
+206,70,2025/06/08, Maintenance,Medium,180,Completed
+207,352,2026/06/18,LAUNDRY ,Low,95,Completed
+208,47,2025/10/16,laundry,Medium,15,Completed
+209,250,2025/11/13,  AIRPORT PICKUP  ,Low,135,Completed
+210,187,2025/06/13,maintenance,High,240,Completed
+211,64,2025/09/11,  HOUSEKEEPING  ,Low,205,Completed
+212,57,2025/08/13,Room Service,Medium,175,Completed
+213,364,2026/07/01,Housekeeping,Medium,195,Completed
+214,325,2026/04/28,Airport Pickup ,Medium,120,Completed
+215,298,2026/09/21,laundry,Low,15,Completed
+216,90,2026/03/25,AIRPORT PICKUP,Low,200,Completed
+217,305,2025/10/13,housekeeping ,Low,195,Completed
+218,424,2025/07/05,MAINTENANCE,High,155,Completed
+219,332,2025/10/14,Laundry,Low,55,Completed
+220,288,2026/03/08,Housekeeping ,Medium,180,Completed
+221,412,2025/05/06,Laundry,Low,140,Completed
+222,51,2025/06/13,housekeeping,Low,45,Completed
+223,241,2025/08/18,laundry ,Medium,170,Completed
+224,307,2025/05/06,laundry ,Medium,190,Completed
+225,143,2025/10/06, room service,Low,80,Completed
+226,36,2026/09/06,LAUNDRY,Medium,200,Completed
+227,462,2026/08/11,room service,High,240,Completed
+228,59,2026/05/02,Laundry,Low,80,Completed
+229,94,2026/04/22,ROOM SERVICE ,High,165,Completed
+230,56,2026/09/25,  LAUNDRY  ,Low,25,Completed
+231,259,2025/10/30,HOUSEKEEPING ,Low,60,Completed
+232,345,2026/04/07,Maintenance,Low,90,Completed
+233,140,2026/08/14,AIRPORT PICKUP,Low,60,Completed
+234,167,2025/11/13,Laundry,Medium,145,Completed
+235,368,2026/06/13,Laundry,High,180,Completed
+236,146,2025/11/18,  Housekeeping  ,Medium,90,Completed
+237,388,2026/07/05,Laundry ,Low,75,Completed
+238,290,2026/08/23, Room Service,Medium,30,Completed
+239,267,2025/07/20,Laundry,Low,50,Completed
+240,271,2025/07/09,ROOM SERVICE,Low,125,Completed
+241,55,2026/02/20,Maintenance,Low,75,Completed
+242,65,2025/05/27,maintenance,Low,125,Completed
+243,288,2026/03/09,housekeeping,Low,195,Completed
+244,59,2026/05/01,MAINTENANCE,Low,120,Completed
+245,105,2026/01/19,HOUSEKEEPING,Low,35,Completed
+246,442,2025/11/23,Housekeeping,Medium,200,Completed
+247,354,2026/06/21,Laundry,Medium,240,Completed
+248,282,2025/11/26,airport pickup,High,45,Completed
+249,368,2026/06/13,Laundry,Low,205,Completed
+250,342,2025/05/30,Housekeeping,Low,110,Completed
+251,143,2025/10/05,Maintenance,Medium,230,Completed
+252,123,2025/05/03,ROOM SERVICE,Low,80,Completed
+253,231,2025/09/27,LAUNDRY ,Low,20,Completed
+254,110,2025/08/11,Housekeeping ,Low,10,Completed
+255,460,2026/08/04,Airport Pickup,Medium,10,Completed
+256,339,2025/05/06,Housekeeping,Medium,80,Completed
+257,415,2026/10/03,  Room Service  ,Low,110,Completed
+258,435,2025/12/19,MAINTENANCE,Low,160,Completed
+259,284,2025/07/08,room service,Low,125,Completed
+260,394,2025/06/10, Maintenance,High,175,Completed
+261,31,2026/09/06,ROOM SERVICE,Low,225,Completed
+262,425,2026/08/20,  Maintenance  ,Medium,20,Completed
+263,445,2026/03/19,HOUSEKEEPING,Low,65,Completed
+264,178,2026/04/26, HOUSEKEEPING,Low,105,Completed
+265,50,2025/10/19,Airport Pickup,Low,225,Completed
+266,410,2026/02/03,room service,High,125,Completed
+267,451,2025/10/19,Room Service,Medium,80,Completed
+268,276,2026/09/04,laundry ,High,155,Completed
+269,477,2026/07/09,Airport Pickup,High,80,Completed
+270,422,2026/08/19,housekeeping,Medium,75,Completed
+271,232,2026/07/26,airport pickup,Medium,105,Completed
+272,375,2026/08/18,maintenance,Low,215,Completed
+273,257,2026/03/28,  Housekeeping  ,Low,15,Completed
+274,146,2025/11/17,Maintenance,Low,215,Completed
+275,76,2025/09/19,room service,Low,190,Completed
+276,43,2025/10/14,room service,Low,220,Completed
+277,266,2025/10/20,HOUSEKEEPING,Medium,220,Completed
+278,422,2026/08/19, Housekeeping,Medium,175,Completed
+279,200,2026/08/24,HOUSEKEEPING,Low,100,Completed
+280,300,2026/05/15,  ROOM SERVICE  ,Low,150,Completed
+281,326,2026/10/08,Room Service ,Low,65,Completed
+282,285,2025/07/25,LAUNDRY,Low,75,Completed
+283,416,2026/04/02,Housekeeping,Low,145,Completed
+284,290,2026/08/23,Maintenance,Medium,240,Completed
+285,452,2025/11/12,Housekeeping,Low,225,Completed
+286,474,2026/01/19,Housekeeping,Low,100,Completed
+287,248,2025/06/04, Room Service,Low,160,Completed
+288,452,2025/11/12,Laundry,Medium,200,Completed
+289,338,2026/06/07,airport pickup,Low,30,Completed
+290,95,2025/09/20,Housekeeping,High,15,Completed
+291,257,2026/04/01,AIRPORT PICKUP,Medium,190,Completed
+292,208,2025/09/10,room service,High,60,Completed
+293,13,2025/10/20,LAUNDRY,Medium,60,Completed
+294,151,2025/12/09,  maintenance  ,Low,40,Completed
+295,198,2026/06/30,Maintenance,Low,185,Completed
+296,10,2026/05/10,Room Service,Low,20,Completed
+297,92,2025/12/05,HOUSEKEEPING ,Medium,195,Completed
+298,222,2025/11/01,Maintenance,Medium,95,Completed
+299,207,2025/06/08,MAINTENANCE,Medium,160,Completed
+300,218,2025/11/06,LAUNDRY,Low,65,Completed
+301,287,2025/11/19,maintenance,Low,45,Completed
+302,372,2026/04/11,Housekeeping,Low,145,Completed
+303,238,2026/05/14,Room Service ,Low,55,Completed
+304,125,2025/05/14,ROOM SERVICE ,Medium,65,Completed
+305,198,2026/06/30,HOUSEKEEPING,Low,160,Completed
+306,15,2026/09/11,Airport Pickup,Low,90,Completed
+307,282,2025/11/24,Housekeeping,Low,35,Completed
+308,428,2026/07/01,AIRPORT PICKUP,Low,95,Completed
+309,403,2025/11/05,ROOM SERVICE,Low,10,Completed
+310,17,2026/06/01,LAUNDRY,Medium,40,Completed
+311,468,2026/03/13,LAUNDRY,Low,15,Completed
+312,116,2026/08/01, airport pickup,Low,95,Completed
+313,52,2026/02/11,Airport Pickup,Low,40,Completed
+314,224,2026/02/15,room service,Medium,235,Completed
+315,420,2026/04/22,Housekeeping ,High,10,Completed
+316,106,2026/09/12,laundry,Low,110,Completed
+317,118,2026/06/01,  Room Service  ,High,230,Completed
+318,44,2026/10/13,room service,Low,10,Completed
+319,43,2025/10/15,airport pickup,Low,25,Completed
+320,400,2025/11/28,HOUSEKEEPING,Low,130,Completed
+321,112,2025/12/04,  Room Service  ,Medium,175,Completed
+322,131,2026/01/27,Housekeeping,Medium,130,Completed
+323,160,2026/05/05,Room Service,Medium,180,Completed
+324,460,2026/08/03, Room Service,Low,45,Completed
+325,85,2026/03/25,Room Service ,Low,185,Completed
+326,360,2026/01/14,  LAUNDRY  ,Medium,30,Completed
+327,326,2026/10/07,Room Service,High,175,Completed
+328,122,2026/02/27,Room Service ,Low,205,Completed
+329,116,2026/07/31,MAINTENANCE,Medium,195,Completed
+330,172,2026/04/02,laundry,Medium,170,Completed
+331,250,2025/11/14,HOUSEKEEPING,Low,205,Completed
+332,7,2026/06/12,ROOM SERVICE,High,20,Completed
+333,346,2025/07/12,AIRPORT PICKUP ,Medium,45,Completed
+334,88,2025/09/11,AIRPORT PICKUP,Medium,90,Completed
+335,269,2025/12/08,housekeeping ,Low,135,Completed
+336,31,2026/09/06, Housekeeping,Low,70,Completed
+337,116,2026/07/29,Laundry,Medium,205,Completed
+338,160,2026/05/05,Room Service,Medium,85,Completed
+339,28,2025/11/14,  laundry  ,Low,20,Completed
+340,48,2026/06/15,Airport Pickup ,Medium,80,Completed
+341,189,2026/03/20,  Housekeeping  ,Medium,150,Completed
+342,417,2026/09/04,housekeeping,Low,120,Completed
+343,211,2025/09/04,Laundry,Low,145,Completed
+344,69,2025/05/16,Housekeeping,Medium,55,Completed
+345,371,2025/10/11,housekeeping,Low,70,Completed
+346,193,2026/02/03,room service,Medium,240,Completed
+347,8,2026/01/21,Maintenance,Medium,140,Completed
+348,322,2025/12/15,HOUSEKEEPING,Medium,185,Completed
+349,146,2025/11/19,Laundry,Medium,230,Completed
+350,79,2025/05/09,laundry,Medium,60,Completed
+351,422,2026/08/19,  HOUSEKEEPING  ,Low,90,Completed
+352,30,2025/09/11,room service,Low,55,Completed
+353,118,2026/06/02,Maintenance,Low,240,Completed
+354,341,2026/10/11,Airport Pickup,Low,65,Completed
+355,387,2026/09/22,Maintenance,Low,65,Completed
+356,36,2026/09/05,MAINTENANCE,Low,95,Completed
+357,133,2026/02/06,Maintenance,Low,70,Completed
+358,105,2026/01/21,maintenance,Low,105,Completed
+359,442,2025/11/23,LAUNDRY,Low,75,Completed
+360,285,2025/07/25,Room Service,High,40,Completed

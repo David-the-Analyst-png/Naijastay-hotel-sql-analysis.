@@ -1,0 +1,381 @@
+guest_id,first_name,last_name,email,phone,city,customer_segment,signup_date
+1,Femi,Oyekan,femi.oyekan.0001@example.com,8009625598,Warri,regular,2024/04/27
+2,Sola,Ibrahim,sola.ibrahim.0002@example.com,9109398769,ibadan,CORPORATE,2025/01/08
+3,Ebuka,Ameh,ebuka.ameh.0003@example.com,9108710070,port harcourt , Regular,2024/06/05
+4,Zainab,Ogunleye,zainab.ogunleye.0004@example.com,7001870473,Lagos,REGULAR,2024/02/15
+5,Dayo,Oladele,dayo.oladele.0005@example.com,9007904489,Lagos,REGULAR ,2024/04/21
+6,Rita,Okafor,rita.okafor.0006@example.com,8103038205,lagos,Regular,2024/08/18
+7,David,Usman,david.usman.0007@example.com,8008608226,abuja,  regular  ,2025/02/12
+8,Fatima,Ibrahim,fatima.ibrahim.0008@example.com,9004106928,Warri, REGULAR,2024/03/12
+9,Bisi,Mohammed,bisi.mohammed.0009@example.com,7001439070,Lagos,Corporate,2024/12/06
+10,Uche,Ogunleye,uche.ogunleye.0010@example.com,9105153715,LAGOS, regular,2024/07/24
+11,Seyi,Sanni,seyi.sanni.0011@example.com,8005444390,kano,corporate,2024/03/02
+12,Sola,Chukwu,sola.chukwu.0012@example.com,8002718542,  Port Harcourt  ,Regular ,2024/09/13
+13,Amaka,Danjuma,amaka.danjuma.0013@example.com,7010600175,ABUJA,CORPORATE,2024/03/08
+14,Samuel,Lawal,samuel.lawal.0014@example.com,8110548149,Lagos, regular,2024/09/26
+15,Sade,Suleiman,sade.suleiman.0015@example.com,8010650688,  BENIN CITY  ,Regular,2025/01/15
+16,Bola,Lawal,bola.lawal.0016@example.com,9110407277,Abuja,REGULAR,2025/02/01
+17,Ife,Usman,ife.usman.0017@example.com,8008335776, Kaduna,CORPORATE,2024/01/09
+18,Ogechi,Olowo,ogechi.olowo.0018@example.com,9005995791,LAGOS,regular,2024/08/11
+19,Ini,Salami,ini.salami.0019@example.com,8004442678,onitsha,Regular,2025/03/05
+20,Ifeanyi,Eze,ifeanyi.eze.0020@example.com,7011372466,Kaduna,REGULAR,2025/01/05
+21,Fatima,Danjuma,fatima.danjuma.0021@example.com,7005926003, Benin City,REGULAR,2024/11/19
+22,Ebuka,Abiola,ebuka.abiola.0022@example.com,9011723085,IBADAN,REGULAR,2024/09/08
+23,Olamide,Ajayi,olamide.ajayi.0023@example.com,9112466328,Calabar,Regular ,2024/03/29
+24,Chisom,Iheanacho,chisom.iheanacho.0024@example.com,9105895547, UYO,Regular,2024/12/26
+25,Musa,Agbaje,musa.agbaje.0025@example.com,7005868169,uyo,REGULAR,2024/01/05
+26,Amina,Akande,amina.akande.0026@example.com,7005563730,KADUNA,Regular,2024/06/01
+27,Kunle,Alabi,kunle.alabi.0027@example.com,8007910904,  ABUJA  ,Corporate,2025/02/17
+28,Ini,Garba,ini.garba.0028@example.com,9003714880,Lagos,Corporate,2024/12/29
+29,Chisom,Afolabi,chisom.afolabi.0029@example.com,8010452086,Jos,  regular  ,2024/12/06
+30,Grace,Okeke,grace.okeke.0030@example.com,7008319554,Kano , Corporate,2025/01/09
+31,Kunle,Ike,kunle.ike.0031@example.com,8009208143, benin city,REGULAR,2024/04/01
+32,Obinna,Afolabi,obinna.afolabi.0032@example.com,8109289864,ABUJA,Regular,2025/01/13
+33,Bamidele,Garba,bamidele.garba.0033@example.com,9110049928,Lagos, regular,2024/06/11
+34,Yemi,Usman,yemi.usman.0034@example.com,9105345267,  KADUNA  ,Regular,2024/01/31
+35,Sola,Umeh,sola.umeh.0035@example.com,9004383004,Abuja ,  VIP  ,2024/04/19
+36,Ibrahim,Olowo,ibrahim.olowo.0036@example.com,7008426794, ABUJA,REGULAR,2024/04/12
+37,Sade,Olawale,sade.olawale.0037@example.com,8105289088,Ibadan,REGULAR,2024/02/15
+38,Dayo,Alabi,dayo.alabi.0038@example.com,8006057408,Asaba,Corporate,2024/02/03
+39,Kemi,Adebayo,kemi.adebayo.0039@example.com,7014032846,Ibadan ,REGULAR,2024/08/19
+40,Udo,Onuoha,udo.onuoha.0040@example.com,9011390737,ONITSHA,Corporate,2024/09/17
+41,Peace,Alabi,peace.alabi.0041@example.com,8114005052,lagos ,REGULAR,2025/01/15
+42,Bisi,Agbaje,bisi.agbaje.0042@example.com,9111484725,abuja,regular,2024/12/05
+43,Bamidele,Oyekan,bamidele.oyekan.0043@example.com,8010976065,CALABAR,Regular,2024/06/02
+44,Esther,Garba,esther.garba.0044@example.com,8008753123,lagos,REGULAR,2025/03/19
+45,Teni,Taiwo,teni.taiwo.0045@example.com,9007973678,ONITSHA,vip,2024/06/25
+46,Tayo,Abiola,tayo.abiola.0046@example.com,7010170047,Lagos,Regular,2024/06/02
+47,Bola,Ameh,bola.ameh.0047@example.com,8114112154, Jos,  regular  ,2025/03/11
+48,Obinna,Obioma,obinna.obioma.0048@example.com,9115265102,KADUNA,REGULAR,2024/10/28
+49,Chika,Garba,chika.garba.0049@example.com,7012823342,Calabar ,VIP,2024/09/01
+50,Olamide,Umeh,olamide.umeh.0050@example.com,8109142598,ADO EKITI,Corporate,2024/04/14
+51,Emeka,Usman,emeka.usman.0051@example.com,7009006821, Kaduna,Regular,2024/04/19
+52,Amaka,Ike,amaka.ike.0052@example.com,9108863449,abuja,REGULAR ,2024/09/27
+53,Ifeanyi,Ibrahim,ifeanyi.ibrahim.0053@example.com,8009911817,Port Harcourt,Regular,2024/06/01
+54,Ada,Idris,ada.idris.0054@example.com,7007844243, abuja,  REGULAR  ,2024/07/19
+55,Ini,Onuoha,ini.onuoha.0055@example.com,8115771280,Enugu,regular,2024/09/15
+56,Ada,Ike,ada.ike.0056@example.com,8110107371,ASABA,corporate,2024/03/21
+57,Ife,Ajayi,ife.ajayi.0057@example.com,9110437553, enugu,REGULAR,2024/08/17
+58,Bola,Afolabi,bola.afolabi.0058@example.com,8114200858,Kaduna,corporate,2024/10/21
+59,Esther,Eze,esther.eze.0059@example.com,8112412507,LAGOS,Regular,2024/01/27
+60,Fatima,Nwosu,fatima.nwosu.0060@example.com,8013515216,KADUNA,regular,2024/08/16
+61,Dayo,Okonkwo,dayo.okonkwo.0061@example.com,9008127778,Onitsha, regular,2024/01/02
+62,Zainab,Oyekan,zainab.oyekan.0062@example.com,9115684858,  LAGOS  ,corporate,2024/11/21
+63,Rita,Danjuma,rita.danjuma.0063@example.com,9012914359,Asaba,REGULAR,2024/08/08
+64,Tobi,Onuoha,tobi.onuoha.0064@example.com,8012984669,Lagos,CORPORATE,2024/03/21
+65,Teni,Idris,teni.idris.0065@example.com,9116438074,port harcourt,  Regular  ,2024/03/17
+66,David,Chukwu,david.chukwu.0066@example.com,8009336380,abuja ,REGULAR,2024/09/18
+67,Dayo,Alabi,dayo.alabi.0067@example.com,8115437819,abuja,REGULAR,2024/12/06
+68,Ifeanyi,Oyekan,ifeanyi.oyekan.0068@example.com,8115140702,Kano ,REGULAR,2025/01/11
+69,Kemi,Abiola,kemi.abiola.0069@example.com,9113492446,Lagos,regular,2024/11/03
+70,Ijeoma,Okafor,ijeoma.okafor.0070@example.com,8117846671,Lagos,Regular,2025/03/01
+71,Femi,Ahmed,femi.ahmed.0071@example.com,8017169437,ILORIN, CORPORATE,2024/11/19
+72,Maryam,Obioma,maryam.obioma.0072@example.com,8017989632,Akure ,VIP,2024/01/02
+73,Samuel,Yusuf,samuel.yusuf.0073@example.com,9117626366,ABUJA,Corporate,2024/05/20
+74,Tayo,Mohammed,tayo.mohammed.0074@example.com,8014943076,abuja,CORPORATE,2024/10/03
+75,Esther,Bello,esther.bello.0075@example.com,7012689738,BENIN CITY,REGULAR,2024/09/26
+76,Ebuka,Adebayo,ebuka.adebayo.0076@example.com,9118559233,Ibadan,regular,2024/10/31
+77,Uche,Oladele,uche.oladele.0077@example.com,7017518409, LAGOS,CORPORATE ,2025/01/26
+78,Funke,Salami,funke.salami.0078@example.com,9017545576,ABEOKUTA ,Regular,2024/01/24
+79,Olamide,Oyekan,olamide.oyekan.0079@example.com,8012954762,LAGOS ,REGULAR,2024/12/02
+80,Osas,Ameh,osas.ameh.0080@example.com,8010218305,lagos,regular,2024/03/02
+81,Efe,Afolabi,efe.afolabi.0081@example.com,8118855876,Abuja,Regular ,2024/09/11
+82,Nneka,Salami,nneka.salami.0082@example.com,9012158327,Port Harcourt ,REGULAR,2025/02/20
+83,Bamidele,Iheanacho,bamidele.iheanacho.0083@example.com,9011785203,Port Harcourt,Regular,2024/10/24
+84,Efe,Afolabi,efe.afolabi.0084@example.com,7017317570,  Lagos  ,regular,2024/04/02
+85,Ebuka,Taiwo,ebuka.taiwo.0085@example.com,9012413012,Lagos ,VIP,2024/01/04
+86,Ngozi,Danjuma,ngozi.danjuma.0086@example.com,8114969738,Benin City,Regular,2025/03/06
+87,Ife,Oladele,ife.oladele.0087@example.com,9019917867,LAGOS,Regular,2024/07/06
+88,Efe,Ahmed,efe.ahmed.0088@example.com,8119880693,ABEOKUTA,regular,2024/09/23
+89,Bamidele,Salami,bamidele.salami.0089@example.com,7013753172, abeokuta,regular,2024/01/22
+90,Hauwa,Obi,hauwa.obi.0090@example.com,8013840017,ABUJA,Regular ,2024/09/06
+91,Emeka,Eke,emeka.eke.0091@example.com,9019223874,Lagos,Corporate ,2024/11/19
+92,Tolu,Olawale,tolu.olawale.0092@example.com,9114587151,JOS,Regular,2024/04/22
+93,Joy,Obi,joy.obi.0093@example.com,8014914441,Lagos, Corporate,2024/05/24
+94,Peter,Abdullahi,peter.abdullahi.0094@example.com,9015436606,abuja, Regular,2024/10/24
+95,Ose,Okeke,ose.okeke.0095@example.com,7014971252,ilorin,Regular,2024/02/06
+96,David,Eke,david.eke.0096@example.com,9021944000,Lagos,vip ,2025/02/06
+97,Osas,Ahmed,osas.ahmed.0097@example.com,9118496770,LAGOS,VIP,2024/06/17
+98,Fatima,Adebayo,fatima.adebayo.0098@example.com,8118072908, Port Harcourt,REGULAR,2024/08/26
+99,Esther,Obi,esther.obi.0099@example.com,9014976427,lagos, CORPORATE,2024/11/25
+100,Teni,Eke,teni.eke.0100@example.com,9015764232,ilorin,Corporate,2024/07/07
+101,Obinna,Omotoso,obinna.omotoso.0101@example.com,7020503925,Abuja,regular,2025/01/19
+102,Yemi,Falana,yemi.falana.0102@example.com,9014965626,Ibadan,REGULAR,2025/01/31
+103,Tayo,Ahmed,tayo.ahmed.0103@example.com,7015454230,ibadan,Regular,2024/10/11
+104,Tobi,Chukwu,tobi.chukwu.0104@example.com,8117979993,OWERRI,regular,2025/02/25
+105,Tobi,Yusuf,tobi.yusuf.0105@example.com,8020218868,LAGOS,Regular ,2024/08/01
+106,Ngozi,Adebayo,ngozi.adebayo.0106@example.com,8119339051,ABUJA,Regular ,2024/06/12
+107,Amina,Falana,amina.falana.0107@example.com,8017534810,Enugu, Regular,2024/05/13
+108,Lola,Danjuma,lola.danjuma.0108@example.com,9016759959,Abuja,vip,2024/10/28
+109,Ibrahim,Falana,ibrahim.falana.0109@example.com,7020089659, Warri,VIP,2024/12/27
+110,Femi,Osei,femi.osei.0110@example.com,9014267309,  LAGOS  ,Regular,2024/06/06
+111,Lola,Oladele,lola.oladele.0111@example.com,8017016869,Kano,Regular,2024/05/29
+112,Kemi,Ibrahim,kemi.ibrahim.0112@example.com,8122898294,Uyo,Regular,2025/03/08
+113,Samuel,Ajayi,samuel.ajayi.0113@example.com,8121646656, jos,Regular,2024/10/08
+114,Ngozi,Bello,ngozi.bello.0114@example.com,8016271701,Abuja,regular,2024/03/22
+115,Tolu,Ibrahim,tolu.ibrahim.0115@example.com,9018026802,Lagos ,Regular ,2024/07/11
+116,Maryam,Nwosu,maryam.nwosu.0116@example.com,8118675919, abuja,REGULAR,2024/05/28
+117,Ife,Mohammed,ife.mohammed.0117@example.com,8023886600,warri,Regular,2024/07/06
+118,Ibrahim,Ekanem,ibrahim.ekanem.0118@example.com,7018867709,IBADAN,regular,2024/03/06
+119,Ogechi,Adekunle,ogechi.adekunle.0119@example.com,8121624230,LAGOS,VIP,2024/08/17
+120,Peace,Eze,peace.eze.0120@example.com,8117285785,Kaduna ,corporate,2024/01/25
+121,Bola,Akinola,bola.akinola.0121@example.com,9117521522,Lagos,VIP,2025/03/16
+122,Chinedu,Alabi,chinedu.alabi.0122@example.com,9121356560,Uyo,Regular,2024/07/09
+123,Ibrahim,Adebayo,ibrahim.adebayo.0123@example.com,8120910560,enugu,CORPORATE,2024/06/21
+124,Dayo,Ajayi,dayo.ajayi.0124@example.com,9019208814,  KADUNA  ,Regular,2024/06/28
+125,Fatima,Osagie,fatima.osagie.0125@example.com,8118434981,Ibadan,Regular,2024/04/05
+126,Jide,Lawal,jide.lawal.0126@example.com,8118457072,Lagos,REGULAR,2024/05/31
+127,Kemi,Umeh,kemi.umeh.0127@example.com,7024997450,IBADAN,REGULAR,2024/08/18
+128,Dayo,Akande,dayo.akande.0128@example.com,8123710116,LAGOS,Regular,2024/09/11
+129,Seyi,Idris,seyi.idris.0129@example.com,7016746573,Lagos,VIP,2025/03/02
+130,Teni,Eke,teni.eke.0130@example.com,9125758637,  Ibadan  ,VIP ,2024/02/04
+131,Lola,Akinola,lola.akinola.0131@example.com,9121715520,calabar,regular,2025/01/08
+132,Kemi,Osei,kemi.osei.0132@example.com,9022839588, lagos,Regular,2024/12/23
+133,Yemi,Iheanacho,yemi.iheanacho.0133@example.com,9124682680,Ibadan,Regular,2024/07/22
+134,Ada,Abdullahi,ada.abdullahi.0134@example.com,9018357123,Warri ,REGULAR,2024/05/13
+135,Amina,Garba,amina.garba.0135@example.com,7025284688,Lagos,regular,2024/11/20
+136,Tobi,Usman,tobi.usman.0136@example.com,8123929015,lagos,regular ,2024/02/23
+137,Daniel,Eke,daniel.eke.0137@example.com,7026816164,lagos ,REGULAR,2024/04/09
+138,Bamidele,Akande,bamidele.akande.0138@example.com,9118024167,BENIN CITY,Regular,2024/12/28
+139,Tolu,Adebayo,tolu.adebayo.0139@example.com,8021117514,abuja,Regular,2024/04/30
+140,Bisi,Suleiman,bisi.suleiman.0140@example.com,7024815558,  ABEOKUTA  ,Regular,2024/01/04
+141,David,Eze,david.eze.0141@example.com,7021476993,Lagos,regular ,2024/01/11
+142,Femi,Ogunleye,femi.ogunleye.0142@example.com,9023339552,Onitsha,Regular,2024/11/09
+143,Joy,Akinola,joy.akinola.0143@example.com,8027342700,ibadan,Corporate,2024/06/01
+144,Ada,Bello,ada.bello.0144@example.com,9126775365,Port Harcourt,regular,2024/03/20
+145,Nneka,Ahmed,nneka.ahmed.0145@example.com,7024361809,abuja,  Corporate  ,2024/12/20
+146,Damilola,Osagie,damilola.osagie.0146@example.com,8020075748,Uyo,corporate,2024/12/28
+147,Ayo,James,ayo.james.0147@example.com,8122528423, CALABAR,CORPORATE,2024/01/26
+148,Teni,Sanni,teni.sanni.0148@example.com,7020192883,ENUGU,Regular,2024/01/21
+149,Ebuka,Olawale,ebuka.olawale.0149@example.com,9127462539,Warri,Corporate,2025/02/27
+150,Olamide,Umeh,olamide.umeh.0150@example.com,8028114120,IBADAN ,corporate,2024/12/29
+151,Kemi,Garba,kemi.garba.0151@example.com,9022094259, Port Harcourt,corporate,2024/03/29
+152,Peace,Abiola,peace.abiola.0152@example.com,8024972243,Lagos ,CORPORATE,2024/03/18
+153,Musa,Olawale,musa.olawale.0153@example.com,9022950912,LAGOS, REGULAR,2024/12/30
+154,Ijeoma,Obioma,ijeoma.obioma.0154@example.com,9025198393,ibadan,REGULAR,2024/12/31
+155,Musa,Sanni,musa.sanni.0155@example.com,9126715774, Benin City,REGULAR,2024/01/24
+156,Esther,Oladele,esther.oladele.0156@example.com,9123323232,Kaduna,Corporate,2024/10/26
+157,Zainab,Salami,zainab.salami.0157@example.com,8126888539, LAGOS, regular,2024/12/29
+158,Ijeoma,Suleiman,ijeoma.suleiman.0158@example.com,8124450676,abuja,regular,2024/12/06
+159,Ijeoma,Afolabi,ijeoma.afolabi.0159@example.com,7029427163,Enugu,Regular ,2024/09/02
+160,Esther,Akande,esther.akande.0160@example.com,9028624772,ibadan,  CORPORATE  ,2024/05/14
+161,Amaka,Adebayo,amaka.adebayo.0161@example.com,7027452849,Kaduna,Regular,2025/02/08
+162,Kunle,Oladele,kunle.oladele.0162@example.com,9125376907,ilorin ,regular,2024/06/18
+163,Jide,Ajayi,jide.ajayi.0163@example.com,8123324876,Lagos,Regular,2025/01/26
+164,Maryam,Ameh,maryam.ameh.0164@example.com,8122401213, Ibadan, regular,2024/10/29
+165,Ife,Osagie,ife.osagie.0165@example.com,8127783850, Jos,REGULAR,2024/03/31
+166,Teni,Alabi,teni.alabi.0166@example.com,8121167538,ABUJA,REGULAR,2024/08/28
+167,Rita,Ajayi,rita.ajayi.0167@example.com,9026624278,AKURE,regular,2025/01/08
+168,Funke,Akinola,funke.akinola.0168@example.com,7030154233,LAGOS, Corporate,2024/08/13
+169,Seyi,Obi,seyi.obi.0169@example.com,9124657092,  Port Harcourt  ,Regular,2024/07/02
+170,Fatima,Eze,fatima.eze.0170@example.com,9128933795,Ibadan,Regular,2024/11/27
+171,Funke,Okeke,funke.okeke.0171@example.com,9028467118,ABUJA, REGULAR,2024/08/04
+172,Esther,Omotoso,esther.omotoso.0172@example.com,9122797337,abuja, Corporate,2024/12/28
+173,Musa,Obioma,musa.obioma.0173@example.com,8126436443,lagos,VIP,2024/06/04
+174,Bisi,Adebayo,bisi.adebayo.0174@example.com,8024022116,Lagos ,regular,2024/01/20
+175,Esther,Iheanacho,esther.iheanacho.0175@example.com,8023973786, Warri,Regular,2024/10/12
+176,Damilola,Umeh,damilola.umeh.0176@example.com,7027346880,  Kaduna  ,corporate ,2024/08/11
+177,Jide,Taiwo,jide.taiwo.0177@example.com,8025805312,ABUJA,Regular ,2024/11/11
+178,Samuel,Olawale,samuel.olawale.0178@example.com,9129451206,Lagos,REGULAR,2024/10/31
+179,Amaka,Abdullahi,amaka.abdullahi.0179@example.com,9123268276,ABUJA,Regular,2025/02/10
+180,Hauwa,Falana,hauwa.falana.0180@example.com,8129842965,Kaduna,  REGULAR  ,2025/01/25
+181,Fatima,Obi,fatima.obi.0181@example.com,7027806347,abuja,Regular,2024/11/29
+182,Rita,Oyekan,rita.oyekan.0182@example.com,7031793958,abeokuta,Regular,2024/01/09
+183,Kunle,Abdullahi,kunle.abdullahi.0183@example.com,8122978394,ABUJA,Regular,2025/01/19
+184,Femi,Afolabi,femi.afolabi.0184@example.com,8023882132,Lagos,Regular,2024/05/17
+185,Sola,Garba,sola.garba.0185@example.com,7027726355,ibadan,VIP,2024/11/15
+186,Funke,Ike,funke.ike.0186@example.com,9127201891,warri ,Regular,2025/01/28
+187,Amaka,Ameh,amaka.ameh.0187@example.com,8126158015,Ilorin,  regular  ,2024/02/17
+188,Funke,James,funke.james.0188@example.com,8024910752,ONITSHA,VIP,2025/01/07
+189,Samuel,Umeh,samuel.umeh.0189@example.com,9125107354,port harcourt,Regular,2024/02/06
+190,Osas,Akande,osas.akande.0190@example.com,7024272113, Uyo,Corporate,2024/04/13
+191,Ebuka,Abdullahi,ebuka.abdullahi.0191@example.com,9031815942,Uyo ,REGULAR,2024/02/20
+192,Jide,Abiola,jide.abiola.0192@example.com,7032125498,Lagos ,Corporate ,2024/08/01
+193,Osas,Falana,osas.falana.0193@example.com,8127931495,Port Harcourt,Regular,2024/05/27
+194,Oluwatobi,Suleiman,oluwatobi.suleiman.0194@example.com,8132339149,kano,Regular,2024/03/18
+195,Oluwatobi,Chukwu,oluwatobi.chukwu.0195@example.com,8127437026,Abuja ,REGULAR,2024/02/11
+196,Ayo,Nwosu,ayo.nwosu.0196@example.com,8127778534,kaduna,VIP,2024/02/13
+197,Bisi,Lawal,bisi.lawal.0197@example.com,8029492895,BENIN CITY, VIP,2024/03/19
+198,Esther,Umar,esther.umar.0198@example.com,7033273338,onitsha,Regular,2025/01/04
+199,Damilola,Alabi,damilola.alabi.0199@example.com,8133225161,Lagos,corporate,2024/02/23
+200,Bamidele,Afolabi,bamidele.afolabi.0200@example.com,7030275168,Lagos,regular,2024/08/02
+201,Femi,Falana,femi.falana.0201@example.com,9028632964,IBADAN, Corporate,2024/02/23
+202,Bisi,Garba,bisi.garba.0202@example.com,9032547413,enugu,regular,2024/06/27
+203,Rita,Afolabi,rita.afolabi.0203@example.com,8126127424, Ado Ekiti,regular,2024/10/05
+204,Ogechi,Ahmed,ogechi.ahmed.0204@example.com,8132360254, Asaba,corporate,2025/01/15
+205,Seyi,Adekunle,seyi.adekunle.0205@example.com,8134544621,lagos,regular,2024/10/07
+206,Bola,Idris,bola.idris.0206@example.com,8032626973,IBADAN,  Regular  ,2024/08/29
+207,Ngozi,Usman,ngozi.usman.0207@example.com,8032103517,lagos,Corporate,2025/01/29
+208,Bola,Okafor,bola.okafor.0208@example.com,9126269234,Warri,corporate ,2024/02/25
+209,Ifeanyi,Adebayo,ifeanyi.adebayo.0209@example.com,7026925339,Ilorin, Regular,2024/11/01
+210,Olamide,Abiola,olamide.abiola.0210@example.com,9028107412,Kano,Regular,2024/06/01
+211,Tolu,Onuoha,tolu.onuoha.0211@example.com,8135802636,  ABUJA  ,Regular,2024/04/03
+212,Olamide,Ajayi,olamide.ajayi.0212@example.com,9031884355,ILORIN ,Regular,2024/07/27
+213,Amaka,Ameh,amaka.ameh.0213@example.com,8126767698, Abuja,vip,2024/09/09
+214,Ogechi,Okafor,ogechi.okafor.0214@example.com,9033080373, kano,regular,2024/09/13
+215,Bamidele,Afolabi,bamidele.afolabi.0215@example.com,8131940459,onitsha,REGULAR,2024/11/06
+216,Ifeanyi,Obi,ifeanyi.obi.0216@example.com,8029545269,ASABA,VIP,2024/03/19
+217,Damilola,Mohammed,damilola.mohammed.0217@example.com,7029778223,Kano,regular,2024/07/10
+218,Amina,Ibrahim,amina.ibrahim.0218@example.com,8029221777, Abuja,REGULAR,2024/02/03
+219,Musa,Onuoha,musa.onuoha.0219@example.com,9127367944,BENIN CITY,Regular ,2024/08/08
+220,Tobi,Okeke,tobi.okeke.0220@example.com,8033369212,AKURE,REGULAR,2024/04/17
+221,Nneka,Sanni,nneka.sanni.0221@example.com,8134803407,uyo,Corporate,2024/09/26
+222,Amaka,Lawal,amaka.lawal.0222@example.com,8034795770,Ibadan,Regular,2024/09/13
+223,Ifeanyi,Adekunle,ifeanyi.adekunle.0223@example.com,7028887587,lagos,Regular,2024/01/08
+224,Sade,Usman,sade.usman.0224@example.com,8135334271,Port Harcourt ,Regular,2024/12/03
+225,Lola,Mohammed,lola.mohammed.0225@example.com,8032482595,lagos,regular,2024/11/10
+226,Hauwa,Chukwu,hauwa.chukwu.0226@example.com,9034070861,abuja,VIP,2024/04/23
+227,Ifeanyi,Danjuma,ifeanyi.danjuma.0227@example.com,8135955974,LAGOS,Regular,2024/07/07
+228,Ose,Okeke,ose.okeke.0228@example.com,9028777465,Kaduna,Regular,2024/10/16
+229,Hauwa,Adebayo,hauwa.adebayo.0229@example.com,9036548715,Lagos, Regular,2024/07/17
+230,Chisom,Obioma,chisom.obioma.0230@example.com,8133372357,kaduna,corporate ,2024/03/23
+231,Bamidele,Mohammed,bamidele.mohammed.0231@example.com,8029178262, Abuja,REGULAR,2024/03/23
+232,Ifeanyi,Danjuma,ifeanyi.danjuma.0232@example.com,9037944256, Ibadan,VIP,2024/09/01
+233,Ini,Umar,ini.umar.0233@example.com,9031083075,Ibadan ,Regular,2024/07/07
+234,Maryam,Nwosu,maryam.nwosu.0234@example.com,9137132170,abuja, Regular,2024/06/24
+235,Amina,Iheanacho,amina.iheanacho.0235@example.com,9032004350,ADO EKITI, corporate,2024/09/16
+236,Sade,Afolabi,sade.afolabi.0236@example.com,8038933698,LAGOS,corporate ,2025/03/18
+237,Grace,Sanni,grace.sanni.0237@example.com,9032549354, kaduna,Regular,2025/01/17
+238,Chinedu,Obi,chinedu.obi.0238@example.com,7030869438,Lagos,  REGULAR  ,2025/02/10
+239,Osas,Oladele,osas.oladele.0239@example.com,8038182798,PORT HARCOURT,REGULAR,2024/03/26
+240,Zainab,Okonkwo,zainab.okonkwo.0240@example.com,9034174972,port harcourt,  Regular  ,2024/01/14
+241,Bola,Abiola,bola.abiola.0241@example.com,9033553739,  Lagos  , regular,2024/11/18
+242,Daniel,Abdullahi,daniel.abdullahi.0242@example.com,9032516146,Lagos ,regular,2024/11/12
+243,Musa,Akande,musa.akande.0243@example.com,8132816453,Kaduna ,REGULAR,2024/06/08
+244,Obinna,Umeh,obinna.umeh.0244@example.com,8134511277,ABUJA,corporate,2024/04/10
+245,Nneka,Mohammed,nneka.mohammed.0245@example.com,8134774202,Port Harcourt, Regular,2024/09/20
+246,Nneka,Ahmed,nneka.ahmed.0246@example.com,7036571387, Lagos,regular,2024/05/01
+247,Ada,Suleiman,ada.suleiman.0247@example.com,9031108659,  LAGOS  , regular,2024/06/27
+248,Rita,Eze,rita.eze.0248@example.com,8134490650,Kano,CORPORATE,2025/02/04
+249,Ogechi,Idris,ogechi.idris.0249@example.com,7031440694,Abuja,Regular ,2025/01/03
+250,Ladi,Okonkwo,ladi.okonkwo.0250@example.com,9139266491,Abuja,Regular,2024/12/13
+251,Sola,Mohammed,sola.mohammed.0251@example.com,8137909602,KANO, corporate,2024/02/20
+252,Olu,Obioma,olu.obioma.0252@example.com,9138231997,Uyo,  Regular  ,2024/10/02
+253,Sola,James,sola.james.0253@example.com,8037443507,IBADAN,Regular,2024/10/21
+254,Femi,Mohammed,femi.mohammed.0254@example.com,9138800669,ABUJA ,VIP,2024/03/25
+255,Tolu,Yusuf,tolu.yusuf.0255@example.com,8138471824,  Lagos  ,  REGULAR  ,2024/07/10
+256,Grace,Osei,grace.osei.0256@example.com,8034129447,Kano,REGULAR,2024/07/28
+257,Emeka,Akinola,emeka.akinola.0257@example.com,8033562785,Abuja,Corporate,2024/10/02
+258,Maryam,Nwosu,maryam.nwosu.0258@example.com,7037652857,Benin City,Corporate,2024/12/04
+259,Peter,Adebayo,peter.adebayo.0259@example.com,7041251750,IBADAN,CORPORATE,2025/01/10
+260,Ijeoma,Obi,ijeoma.obi.0260@example.com,9137010336,UYO, regular,2024/12/21
+261,Olamide,Chukwu,olamide.chukwu.0261@example.com,9036980626,Enugu, vip,2024/07/04
+262,Esther,Usman,esther.usman.0262@example.com,9141619093,abuja,regular ,2024/11/07
+263,Funke,Ahmed,funke.ahmed.0263@example.com,9033142852,lagos,Regular,2024/04/05
+264,Osas,Olawale,osas.olawale.0264@example.com,9140725824,Lagos,Corporate,2024/07/22
+265,Esther,Sanni,esther.sanni.0265@example.com,9135583357,LAGOS,REGULAR,2025/03/15
+266,Zainab,Ekanem,zainab.ekanem.0266@example.com,8036321114,Lagos,Regular,2024/11/15
+267,Ogechi,Osei,ogechi.osei.0267@example.com,8036247840,Benin City,vip,2024/05/28
+268,Ngozi,Adebayo,ngozi.adebayo.0268@example.com,8043099580,Akure ,Regular,2024/05/15
+269,Tobi,Sanni,tobi.sanni.0269@example.com,8135780825,Lagos, regular,2024/02/11
+270,Joy,Osei,joy.osei.0270@example.com,9041786335,Abeokuta,corporate,2024/06/21
+271,Ayo,Suleiman,ayo.suleiman.0271@example.com,7036970678,Ibadan,Regular,2024/04/12
+272,Bola,Okeke,bola.okeke.0272@example.com,8140130794,Kano,Regular,2025/02/02
+273,Funke,Oladele,funke.oladele.0273@example.com,9141385879,abuja,REGULAR,2025/01/02
+274,Maryam,Idris,maryam.idris.0274@example.com,8143251111,ABUJA,Regular,2024/08/04
+275,Ogechi,Umar,ogechi.umar.0275@example.com,8144109528, PORT HARCOURT,REGULAR,2024/08/21
+276,Hauwa,Lawal,hauwa.lawal.0276@example.com,8134452528,MAKURDI,REGULAR,2024/09/06
+277,Sade,Bello,sade.bello.0277@example.com,9140695866,Calabar, REGULAR,2024/12/24
+278,Fatima,Ekanem,fatima.ekanem.0278@example.com,8039191979,calabar,Regular,2025/03/11
+279,David,Obioma,david.obioma.0279@example.com,7039795659,Akure,regular,2024/03/02
+280,Ebuka,Olawale,ebuka.olawale.0280@example.com,9035148005,Lagos,Regular,2024/10/07
+281,Joy,Bello,joy.bello.0281@example.com,8139262968,Akure,Regular,2024/01/16
+282,Bisi,Ajayi,bisi.ajayi.0282@example.com,9044295112, Warri,Regular,2024/09/12
+283,Ayo,Oyekan,ayo.oyekan.0283@example.com,9042224358,ABEOKUTA,regular,2024/08/15
+284,David,Okafor,david.okafor.0284@example.com,8141334728,kaduna,Regular,2024/05/05
+285,Olamide,Nwosu,olamide.nwosu.0285@example.com,7042486127, OWERRI,REGULAR,2024/05/30
+286,Ijeoma,Yusuf,ijeoma.yusuf.0286@example.com,9143661278,Abuja,Corporate,2024/02/28
+287,Daniel,Okeke,daniel.okeke.0287@example.com,9138290183,  asaba  ,regular,2024/04/22
+288,Hauwa,Ike,hauwa.ike.0288@example.com,8139531443,KANO,regular,2025/02/07
+289,Joy,Bello,joy.bello.0289@example.com,9040922066,LAGOS,regular ,2024/12/05
+290,Esther,Eke,esther.eke.0290@example.com,8046038600,Lagos,REGULAR,2024/04/15
+291,Tolu,Nwosu,tolu.nwosu.0291@example.com,7041872046,ilorin ,regular,2024/03/26
+292,Rita,Salami,rita.salami.0292@example.com,9140455096,Lagos,regular,2024/03/20
+293,Dayo,Salami,dayo.salami.0293@example.com,8036869096,PORT HARCOURT,CORPORATE,2024/12/08
+294,Kemi,Nwosu,kemi.nwosu.0294@example.com,9141678153,abuja, CORPORATE,2024/08/28
+295,Nneka,Osagie,nneka.osagie.0295@example.com,8143521173,Ibadan,regular,2024/04/22
+296,Peace,Abiola,peace.abiola.0296@example.com,8042790150,LAGOS,VIP,2024/09/13
+297,Ada,Olawale,ada.olawale.0297@example.com,8145364131,Ibadan,  Regular  ,2024/11/26
+298,Tayo,Akande,tayo.akande.0298@example.com,7038057958, Abeokuta,Regular,2024/01/13
+299,Jide,Eze,jide.eze.0299@example.com,9145753866,Onitsha ,Regular,2024/02/25
+300,Sade,Ajayi,sade.ajayi.0300@example.com,8039698294,LAGOS,regular,2024/08/24
+301,Ngozi,Falana,ngozi.falana.0301@example.com,9142935822,KANO,REGULAR,2024/11/19
+302,Sola,Umar,sola.umar.0302@example.com,9042547392,ado ekiti,  regular  ,2024/11/29
+303,Samuel,Abiola,samuel.abiola.0303@example.com,7040200028,kano,REGULAR,2024/12/28
+304,Chinedu,Danjuma,chinedu.danjuma.0304@example.com,7047441496,ibadan,vip,2024/01/08
+305,Emeka,Umar,emeka.umar.0305@example.com,9047907750,lagos,regular,2024/04/15
+306,Tobi,Garba,tobi.garba.0306@example.com,8040284870,MAKURDI,Regular,2024/06/13
+307,Ife,Umar,ife.umar.0307@example.com,7039741804,port harcourt, REGULAR,2024/12/23
+308,Ngozi,Garba,ngozi.garba.0308@example.com,7042575357,ABUJA,Regular,2024/09/04
+309,Yemi,Olowo,yemi.olowo.0309@example.com,8142301831,Onitsha,Corporate,2024/05/01
+310,Peter,Bello,peter.bello.0310@example.com,9043306932,Calabar,VIP,2024/11/22
+311,Ini,Ajayi,ini.ajayi.0311@example.com,7045613731,  LAGOS  ,REGULAR,2024/11/20
+312,Ada,Obioma,ada.obioma.0312@example.com,7045578345,asaba,REGULAR,2024/06/01
+313,Bisi,Onuoha,bisi.onuoha.0313@example.com,9041722128, abuja,VIP,2025/01/01
+314,Bamidele,Danjuma,bamidele.danjuma.0314@example.com,7039450870,Ado Ekiti,  regular  ,2024/05/07
+315,Ebuka,Akande,ebuka.akande.0315@example.com,8048402173,Enugu,Regular,2024/06/12
+316,Tayo,Oladele,tayo.oladele.0316@example.com,9043143280, Warri,Regular,2024/11/14
+317,Uche,Olawale,uche.olawale.0317@example.com,8144189690,ibadan, Corporate,2024/05/15
+318,Kunle,Okafor,kunle.okafor.0318@example.com,9142043691,Ibadan,regular ,2024/01/20
+319,Funke,Agbaje,funke.agbaje.0319@example.com,9039785815, kaduna, Regular,2024/01/20
+320,Esther,Ameh,esther.ameh.0320@example.com,8148703491,Ibadan, regular,2024/02/18
+321,Ose,Chukwu,ose.chukwu.0321@example.com,9141603327, Abuja,REGULAR ,2024/02/14
+322,Osas,Osei,osas.osei.0322@example.com,8141425097,Lagos,Regular,2024/02/02
+323,Ose,Olawale,ose.olawale.0323@example.com,8043546711,WARRI,Regular,2024/07/21
+324,Yemi,Oladele,yemi.oladele.0324@example.com,9145241191,Kaduna,CORPORATE,2024/02/29
+325,Kunle,Oyekan,kunle.oyekan.0325@example.com,9043775356,ABUJA ,Regular,2024/06/06
+326,Ijeoma,Olowo,ijeoma.olowo.0326@example.com,8047579647,Akure,Corporate,2025/02/28
+327,Osas,Oyekan,osas.oyekan.0327@example.com,9047959239,Lagos,Corporate,2024/05/08
+328,Bamidele,Danjuma,bamidele.danjuma.0328@example.com,9145678306,ibadan,REGULAR,2024/07/06
+329,Seyi,Obioma,seyi.obioma.0329@example.com,9042181615,IBADAN,corporate,2024/12/05
+330,Jide,Onuoha,jide.onuoha.0330@example.com,8048503546,  Port Harcourt  , CORPORATE,2024/12/03
+331,Ibrahim,Akande,ibrahim.akande.0331@example.com,8043795676,KADUNA,regular,2024/03/10
+332,Emeka,Garba,emeka.garba.0332@example.com,7047485956,lagos,Regular ,2024/05/07
+333,Uche,Okeke,uche.okeke.0333@example.com,8147622991,IBADAN ,regular ,2024/12/23
+334,Ada,James,ada.james.0334@example.com,7043739231,LAGOS,CORPORATE,2024/10/09
+335,Ebuka,Umar,ebuka.umar.0335@example.com,8043800032,LAGOS,REGULAR,2024/07/21
+336,Uche,Nwosu,uche.nwosu.0336@example.com,8145069092, Kano,Corporate,2024/11/03
+337,Peter,Olawale,peter.olawale.0337@example.com,7044941075,Lagos,corporate,2024/05/04
+338,Amaka,Salami,amaka.salami.0338@example.com,7050829147, ONITSHA,regular,2024/07/28
+339,Olamide,Ibrahim,olamide.ibrahim.0339@example.com,9150322635,Lagos,Regular,2024/07/30
+340,Ose,Osei,ose.osei.0340@example.com,7050124342,abuja,corporate,2024/01/12
+341,Amina,Okafor,amina.okafor.0341@example.com,9144882122,Ibadan,Regular,2024/02/04
+342,Bola,Suleiman,bola.suleiman.0342@example.com,7049070842,OWERRI,REGULAR,2024/09/21
+343,Teni,Oladele,teni.oladele.0343@example.com,9145249975,WARRI,vip,2024/09/18
+344,Amina,Ogunleye,amina.ogunleye.0344@example.com,7047696831,Lagos,regular,2024/12/16
+345,Peter,Sanni,peter.sanni.0345@example.com,7051047505,ABUJA,REGULAR,2025/03/14
+346,Ibrahim,Umar,ibrahim.umar.0346@example.com,8050260318, Warri,Regular,2024/04/23
+347,Grace,Nwosu,grace.nwosu.0347@example.com,8148337000,Abuja,Regular,2024/05/31
+348,Amaka,Adekunle,amaka.adekunle.0348@example.com,9049207751,Lagos,VIP,2024/04/21
+349,Femi,Oyekan,femi.oyekan.0349@example.com,7044063452,ABUJA, corporate,2024/02/02
+350,Joy,Danjuma,joy.danjuma.0350@example.com,9043629556,  abuja  , Regular,2024/12/07
+351,Sade,Idris,sade.idris.0351@example.com,8151708404,Owerri ,Corporate,2024/12/05
+352,Maryam,Okafor,maryam.okafor.0352@example.com,9150025858,ibadan,Regular,2024/09/02
+353,Olamide,James,olamide.james.0353@example.com,9147679009,abuja ,Regular,2024/06/12
+354,Oluwatobi,Lawal,oluwatobi.lawal.0354@example.com,7045884648,MAKURDI,REGULAR,2024/02/12
+355,Grace,Alabi,grace.alabi.0355@example.com,9147242016,ENUGU,  CORPORATE  ,2024/08/09
+356,Ada,Osagie,ada.osagie.0356@example.com,8045412414,ibadan,Regular ,2025/02/01
+357,Efe,Garba,efe.garba.0357@example.com,8152386970,  ABUJA  , Regular,2025/03/10
+358,Bola,Afolabi,bola.afolabi.0358@example.com,9153199906,Jos,Regular,2024/03/14
+359,Jide,Chukwu,jide.chukwu.0359@example.com,8146543153,benin city,Regular,2024/02/04
+360,Chinedu,Adekunle,chinedu.adekunle.0360@example.com,9153322229,JOS ,corporate,2024/01/11
+361,David,Taiwo,david.taiwo.0361@example.com,7045792939,Abuja, Corporate,2025/02/07
+362,Osas,Akande,osas.akande.0362@example.com,8153503565, KANO,Regular,2025/03/09
+363,Bisi,Adekunle,bisi.adekunle.0363@example.com,9151719267,UYO,Regular,2024/10/17
+364,David,Chukwu,david.chukwu.0364@example.com,8151421631, Benin City,Corporate ,2024/11/07
+365,Dayo,Salami,dayo.salami.0365@example.com,9054020164,LAGOS,regular,2024/03/29
+366,Chika,Falana,chika.falana.0366@example.com,9150473091, KANO,  corporate  ,2024/11/25
+367,Osas,Falana,osas.falana.0367@example.com,8052624615,OWERRI,Corporate,2024/06/09
+368,Damilola,Akinola,damilola.akinola.0368@example.com,9048330382,Abuja,Regular,2024/05/14
+369,Amaka,Omotoso,amaka.omotoso.0369@example.com,9147859572,  Enugu  , VIP,2025/02/04
+370,Tobi,Umar,tobi.umar.0370@example.com,9046323145,ibadan,Regular,2024/07/21
+371,Ifeanyi,Idris,ifeanyi.idris.0371@example.com,8152461692,Lagos,Regular,2025/01/20
+372,Bola,Okonkwo,bola.okonkwo.0372@example.com,9049537688,KANO,Corporate,2025/02/26
+373,Zainab,Adekunle,zainab.adekunle.0373@example.com,7051031462,Lagos,REGULAR,2024/07/15
+374,Ijeoma,Umeh,ijeoma.umeh.0374@example.com,9049120429, enugu, Regular,2024/05/28
+375,Udo,Olowo,udo.olowo.0375@example.com,8151331828,Jos, Regular,2024/12/13
+376,Lola,Salami,lola.salami.0376@example.com,8154316087,Port Harcourt, Regular,2025/03/17
+377,Musa,Akande,musa.akande.0377@example.com,8056948761,Ilorin,REGULAR,2024/06/16
+378,Osas,Garba,osas.garba.0378@example.com,7050988201,Kaduna ,REGULAR,2024/12/30
+379,Bisi,Bello,bisi.bello.0379@example.com,8156582271,LAGOS,Regular,2025/03/19
+380,Musa,Obioma,musa.obioma.0380@example.com,8156342484,LAGOS,  CORPORATE  ,2025/03/01
